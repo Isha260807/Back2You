@@ -50,7 +50,7 @@ const AnimatedTitle = () => {
 const HomePage = () => {
   return (
     <div
-      className="bg-[#000b1e] flex flex-col md:flex-row items-center justify-between min-h-[80vh] px-6 md:px-20"
+      className=" flex flex-col md:flex-row items-center justify-between min-h-[80vh] px-6 md:px-20"
     >
       {/* Left Section: Boy and Text */}
       <div className="flex items-start gap-6 md:w-1/2">
